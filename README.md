@@ -49,8 +49,22 @@ docker-compose up --build
 
 This will start backend on :4000 and frontend on :3000.
 
-## 🤝 Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md)
+## 🤝 Contributing Guide
+
+1. **Fork** the repository and create a new branch.
+2. Make your changes (ensure `npm run lint` passes).
+3. Submit a **pull request** with a clear description.
+4. Tag issues with labels like `feature`, `bug`, `enhancement`.
+
+## Coding Guidelines
+- Use ESLint + Prettier formatting.
+- Keep commits small and meaningful.
+- Update README or comments if you change major functionality.
+
+## Hackathon Tip
+- Always create a new branch per feature (e.g. `feature/ai-integration`).
+- Use Issues/Projects tab to track tasks.
+
 
 ## 📜 License
 [MIT](LICENSE)
