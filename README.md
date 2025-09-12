@@ -4,7 +4,7 @@
 request emergency ambulances with shortest path routing, and connect with doctors 
 or AI assistance.
 
-## 📸 Screenshots (Add After Building)
+## 📸 Screenshots
 - Home screen with map
 - Ambulance route & alerts
 - AI assistant panel
